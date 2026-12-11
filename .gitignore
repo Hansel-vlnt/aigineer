@@ -1,0 +1,52 @@
+# Local AI learning guides (never pushed; learner builds modules/ by hand)
+guides/
+
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets & local config
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# AI / ML data, weights & vector stores (never commit large artifacts)
+data/raw/
+data/processed/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+chroma_db/
+qdrant_storage/
+mlruns/
+
+# Infrastructure & Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
