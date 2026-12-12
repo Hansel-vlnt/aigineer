@@ -1,0 +1,25 @@
+[project]
+name = "aigineer-foundations"
+version = "0.1.0"
+description = "Module 00: Software foundations for AI engineering."
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "tenacity>=9.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aigineer_foundations"]
+# Di bawah [tool.pytest.ini_options], tambahkan:
+testpaths = ["modules/00-foundations/tests"]
+pythonpath = ["modules/00-foundations/src"]
+
+# Di bagian paling bawah root pyproject.toml, tambahkan:
+[tool.ruff.lint.isort]
+known-first-party = ["aigineer_foundations"]
